@@ -311,6 +311,55 @@ h1{transform-origin:50% 50%}
   .tl .it{padding-right:78px;}
   .tl .it h3,.tl .it p,.tl .it small{max-width:calc(100% - 2px);}
 }
+
+/* Trabalhos: elevar Top 1/2/3 e manter todo o conteúdo visível */
+.tl{overflow:visible;}
+.tl .stick{
+  min-height:100svh;
+  padding-top:112px;
+  padding-bottom:15vh;
+  overflow:hidden;
+}
+.tl .ano{
+  align-self:center;
+  transform:translateY(-4vh);
+}
+.tl .col{
+  min-width:0;
+  max-width:100%;
+  padding-right:clamp(16px,3vw,52px);
+}
+.tl .it{
+  min-width:0;
+  max-width:100%;
+}
+.tl .it h3,.tl .it p,.tl .tags{
+  overflow-wrap:anywhere;
+  word-break:normal;
+}
+.tl .tags{padding-bottom:12px;}
+@media (max-width:720px){
+  .tl .stick{
+    min-height:100svh;
+    padding-top:96px;
+    padding-bottom:18vh;
+    overflow:hidden;
+  }
+  .tl .ano{
+    align-self:center;
+    transform:translateY(-2vh);
+    font-size:clamp(5.5rem,26vw,11rem);
+  }
+  .tl .col{padding-right:0;}
+  .tl .tags{padding-bottom:18px;}
+}
+
+/* Imagem completa e menor na apresentação do projeto */
+.tl .shot{height:clamp(160px,18vw,220px);}
+.tl .shot-img{height:100%;object-fit:contain;object-position:center center;background:#1d1d1f;}
+@media (max-width:720px){
+  .tl .shot{height:108px;}
+}
 </style>
 </head>
 <body>
