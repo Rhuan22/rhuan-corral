@@ -340,3 +340,6 @@ h1{transform-origin:50% 50%}
 @media (max-width:720px){
   .hero h1{font-size:clamp(2rem,10vw,5rem);}
 }
+
+.logo-mark{width:28px;height:28px;display:block;flex:none;border-radius:8px;box-shadow:0 0 18px #007aff35;}
+@media (max-width:899px){.logo-mark{width:26px;height:26px;border-radius:7px}}
